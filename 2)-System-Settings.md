@@ -1,6 +1,6 @@
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/system-settings.jpg?raw=true)
 
-System settings gives you the options need to configure the follow OS settings:
+Found at the root menus; system settings gives you the options need to configure the follow OS settings:
 - Date/Time Configuration
 - Number of Channels
 - Build New Crops on SD Card
