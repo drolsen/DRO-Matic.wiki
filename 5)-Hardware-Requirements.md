@@ -17,7 +17,7 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <tr>
 <th>Part</th>
 <th>Image/URL</th>
-<th>Number of Units</th>
+<th># of Units</th>
 <th>Price</th>
 </tr>
 </thead>
