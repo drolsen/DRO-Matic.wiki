@@ -21,6 +21,8 @@ Allows you to set the number of channels (aka solutions, pumps, syringes) this c
 
 ## EC/PPM Range Configuration
 ![](https://raw.githubusercontent.com/devinrayolsen/DRO-Matic/master/images/system-ppm.jpg?raw=true)
+![](https://github.com/devinrayolsen/DRO-Matic/blob/development/images/system-phrange.jpg?raw=true)
+![](https://github.com/devinrayolsen/DRO-Matic/blob/development/images/system-phch.jpg?raw=true)
 Allows you to configure the min and max EC/PPM range you would like your doser to be withing over your total solutions used.
 
 ## PH Range/Channel Configuration
