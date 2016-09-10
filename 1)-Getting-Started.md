@@ -1,7 +1,7 @@
 #<img src="http://www.freeiconspng.com/uploads/warning-icon-5.png" width="24"> Important
 **Before we can even get started using the DROMatic OS, it is VERY important to know that this started out as a DIY project, so the actual dosing hardware this OS controls is not commercially available. You too will need to build the doser your own before this OS even beings to make sense. If you are looking for information and examples of the actual doser hardware requirements and construction you can do so by going to our <a href="https://github.com/devinrayolsen/DROmatic/wiki/5)-Hardware-Requirements">dosing hardware wiki page found here</a>.**
 
-#<img src="https://cdn3.iconfinder.com/data/icons/party-flat-colorful/614/2575_-_Party_I-512.png" width="64"> Congratulations <img src="https://cdn0.iconfinder.com/data/icons/party-icons/110/Party-Poppers-512.png" width="64">
+#<img src="https://cdn0.iconfinder.com/data/icons/party-icons/110/Party-Poppers-512.png" width="64"> Congratulations <img src="https://cdn3.iconfinder.com/data/icons/party-flat-colorful/614/2575_-_Party_I-512.png" width="64">
 If you have in fact already have finished building your dosing hardware, then I say well done! You have made it very far, so now let me help you finish the project by presenting the DROMatic OS! 
 
 ###Format SD
