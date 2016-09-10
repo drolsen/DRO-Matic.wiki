@@ -12,6 +12,7 @@ Found at the root menus; system settings gives you the options need to configure
 
 ## Date/Time Configuration
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/system-datetime.jpg?raw=true)
+![](https://github.com/devinrayolsen/DRO-Matic/blob/master/images/system-setdatetime.jpg?raw=true)
 Allows you to set the system's date and time. Once set you should never loose that configured time even if you loose power thanks to the RTC adapter. Use the up, down, left, right Key shield buttons to move around screen and change values. Once set, move cursor on screen to done option to save.
 
 ## Number of Channels
