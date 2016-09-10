@@ -91,7 +91,7 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <tr>
 <td>Sanded Plywood (Common: 1/2 in. x 2 ft. x 4 ft.; Actual: 0.451 in. x 23.75 in. x 47.75 in.)</td>
 <td><a href="http://www.homedepot.com/p/Sanded-Plywood-Common-1-2-in-x-2-ft-x-4-ft-Actual-0-451-in-x-23-75-in-x-47-75-in-1502104/202089006"><img src="http://www.homedepot.com/catalog/productImages/400/b6/b62e918f-4501-4f51-8612-8b4b3a679fad_400.jpg" width="128"></a></td>
-<td>2</td>
+<td>1</td>
 <td>$15.25</td>
 </tr>
 <tr>
