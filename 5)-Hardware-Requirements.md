@@ -46,7 +46,7 @@ The syringe doser approach is most likely going to be the most cost effective ap
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=vrFCVSegT5M
 " target="_blank"><img src="http://img.youtube.com/vi/vrFCVSegT5M/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 
 <table>
 <thead>
