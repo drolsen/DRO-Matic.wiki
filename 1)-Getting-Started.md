@@ -4,13 +4,13 @@
 #<img src="https://cdn0.iconfinder.com/data/icons/party-icons/110/Party-Poppers-512.png" width="64"> Congratulations <img src="https://cdn3.iconfinder.com/data/icons/party-flat-colorful/614/2575_-_Party_I-512.png" width="64">
 If you have in fact already have finished building your dosing hardware, then I say well done! You have made it very far, so now let me help you finish the project by presenting the DROMatic OS! 
 
-###1)Format SD
+###1) Format SD
 First, lets format our MicroSD card using any OS of choice and then plug the SD card into your Arduino SD card adapter. Now you are ready to download a copy of the DROMatic OS from here on github. 
 
-###2)Compile OS
+###2) Compile OS
 Once downloaded, open up the DROMatic.ino file with either your own IDE (visual studio for example) or Arduino IDE. Compile/Upload the DROMatic.ino to your Arduino Mega 2560 and you should be ready to go.
 
-###3)Create Crop
+###3) Create Crop
 The very first screen the DROMatic OS will present you with on a freshly formatted SD card will be to create your first crop. 
 
 Simply use the LCD keypad's up, down, left and right buttons to scroll through alpha/numerical characters and name your crop. Once you have your crops desired name, scroll to the done on screen and press select to start building your first crop. Building a crop can take up to about 20 - 30 seconds so please let finish before cutting power to Arduino.
