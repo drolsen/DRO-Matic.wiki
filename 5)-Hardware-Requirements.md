@@ -83,51 +83,60 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$3.99</td>
 </tr>
 <tr>
-<th>2 in. x 3 in. x 96 in.</th>
-<th><a href="http://www.homedepot.com/p/2-in-x-3-in-x-96-in-Select-Kiln-Dried-Whitewood-Stud-845000/100038668"><img src="http://www.homedepot.com/catalog/productImages/400/18/18dd713a-355e-470e-b283-6abafb3d1cdd_400.jpg" width="128"></a></th>
-<th>2</th>
-<th>$1.98</th>
+<td>2 in. x 3 in. x 96 in.</td>
+<td><a href="http://www.homedepot.com/p/2-in-x-3-in-x-96-in-Select-Kiln-Dried-Whitewood-Stud-845000/100038668"><img src="http://www.homedepot.com/catalog/productImages/400/18/18dd713a-355e-470e-b283-6abafb3d1cdd_400.jpg" width="128"></a></td>
+<td>2</td>
+<td>$1.98</td>
 </tr>
 <tr>
-<th>Sanded Plywood (Common: 1/2 in. x 2 ft. x 4 ft.; Actual: 0.451 in. x 23.75 in. x 47.75 in.)</th>
-<th><a href="http://www.homedepot.com/p/Sanded-Plywood-Common-1-2-in-x-2-ft-x-4-ft-Actual-0-451-in-x-23-75-in-x-47-75-in-1502104/202089006"><img src="http://www.homedepot.com/catalog/productImages/400/b6/b62e918f-4501-4f51-8612-8b4b3a679fad_400.jpg" width="128"></a></th>
-<th>2</th>
-<th>$15.25</th>
+<td>Sanded Plywood (Common: 1/2 in. x 2 ft. x 4 ft.; Actual: 0.451 in. x 23.75 in. x 47.75 in.)</td>
+<td><a href="http://www.homedepot.com/p/Sanded-Plywood-Common-1-2-in-x-2-ft-x-4-ft-Actual-0-451-in-x-23-75-in-x-47-75-in-1502104/202089006"><img src="http://www.homedepot.com/catalog/productImages/400/b6/b62e918f-4501-4f51-8612-8b4b3a679fad_400.jpg" width="128"></a></td>
+<td>2</td>
+<td>$15.25</td>
+</tr>
+<tr>
+<td>3/4 in. Zinc Plated Corner Braces (4-Pack)</td>
+<td><a href="http://www.homedepot.com/p/Everbilt-3-4-in-Zinc-Plated-Corner-Braces-4-Pack-13542/202950157"><img src="http://www.homedepot.com/catalog/productImages/400/7f/7f110291-0fa1-4b34-afeb-3869c0a74ca9_400.jpg" width="128"></a></td>
+<td>20</td>
+<td>$1.97</td>
+</tr>
+<tr>
+<td>3/8 in.-16 tpi x 24 in. Zinc-Plated Threaded Rod</td>
+<td><a href="http://www.homedepot.com/p/Everbilt-3-8-in-16-tpi-x-24-in-Zinc-Plated-Threaded-Rod-802167/204274007"><img src="http://www.homedepot.com/catalog/productImages/1000/f3/f39f2d97-f71c-4d2b-9808-3bc51c5af887_1000.jpg" width="128"></a></td>
+<td>2</td>
+<td>$1.97</td>
+</tr>
+<tr>
+<td>1/8 in. x 48 in. Plain Steel Cold Rolled Round Rod</td>
+<td><a href="http://www.homedepot.com/p/Everbilt-1-8-in-x-48-in-Plain-Steel-Cold-Rolled-Round-Rod-801567/204273942"><img src="http://www.homedepot.com/catalog/productImages/400/6b/6b738bf9-f238-46e7-a0ff-e2999d41ae3e_400.jpg" width="128"></a></td>
+<td>2</td>
+<td>$2.97</td>
+</tr>
+<tr>
+<td>CycleMore 2 PCS Aluminum Flexible Z Axes Coupler 5mm x 8mm 5/16</td>
+<td><a href="https://www.amazon.com/gp/product/B017OSQUTK/"><img src="https://images-na.ssl-images-amazon.com/images/I/41sYRJqfzjL.jpg" width="128"></a></td>
+<td>5</td>
+<td>$9.89</td>
+</tr>
+<tr>
+<td>2032 Battery Li-Ion Rechargeable Button Cell LR2032 2 pack</td>
+<td><a href="https://www.amazon.com/gp/product/B0058E94O6/"><img src="https://images-na.ssl-images-amazon.com/images/I/11lqbDdBkML.jpg" width="128"></a></td>
+<td>1</td>
+<td>$4.79</td>
+</tr>
+<tr>
+<td>Female luer x 1/4" hose barb adapter, Nylon, 25/pk</td>
+<td><a href="https://www.amazon.com/gp/product/B003NV4WEI/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/21PNZM9-s1L.jpg" width="128"></a></td>
+<td>1</td>
+<td>$9.00</td>
+</tr>
+<tr>
+<td>Male luer with lock ring x 1/4" hose barb, nylon, pack of 25</td>
+<td><a href="https://www.amazon.com/gp/product/B003NV0ORW/"><img src="https://images-na.ssl-images-amazon.com/images/I/21DV6L97hzL.jpg" width="128"></a></td>
+<td>1</td>
+<td>$10.50</td>
 </tr>
 </tbody>
-
-
-</table>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
 
 ## The Peristaltic Pump Doser Supplies:
 The Peristalic pump doser is going to require far less craftsmanship but will cost more.
