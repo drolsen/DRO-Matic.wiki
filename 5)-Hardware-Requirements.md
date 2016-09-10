@@ -149,8 +149,14 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$5</td>
 </tr>
 <tr>
-<td colspan="3">Total:</td>
-<td>$628.9</td>
+<td>SainSmart 16-Channel Relay Module</td>
+<td><a href="https://www.amazon.com/gp/product/B0057OC66U/ref=od_aui_detailpages00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/512QTIJ6KLL.jpg" width="128"></a></td>
+<td>1</td>
+<td>$14.80 </td>
+</tr>
+<tr>
+<td colspan="3" style="text-align:right;">Total:</td>
+<td>$643.70 plus shipping</td>
 </tr>
 </tbody>
 
