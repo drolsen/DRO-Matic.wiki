@@ -47,7 +47,7 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$8.95</td>
 </tr>
 <tr>
-<td></td>
+<td>Precision 608ZZ 8mm x 22mm x 7mm Double Shielded Premium Ball Bearing</td>
 <td><a href="https://www.amazon.com/gp/product/B00I508VXA/"><img src="https://images-na.ssl-images-amazon.com/images/I/41lmVWcKS9L.jpg" width="128"></a></td>
 <td>10</td>
 <td>$0.99</td>
