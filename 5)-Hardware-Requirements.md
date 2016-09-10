@@ -143,8 +143,14 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$3.24</td>
 </tr>
 <tr>
+<td>Dual Check Valve (Q-DVALVE)</td>
+<td><a href="http://us.bbraunoem.com/cps/rde/xchg/oem-bbraunoem-en-us/hs.xsl/products.html?prid=S5401086SN"><img src="http://us.bbraunoem.com/service-layer-core/res/public/thumbnail/BPG000000000000000100007818000000/4E0C1781174B07C0E1008000D40010994E0C1783174B07C0E1008000D4001099?vc=MS_OEM_EN_US&s=fa0c62f913cc61fb8b9686630bda4dbb" width="128"></a></td>
+<td>10</td>
+<td>$5</td>
+</tr>
+<tr>
 <td colspan="3">Total:</td>
-<td>$578.9</td>
+<td>$628.9</td>
 </tr>
 </tbody>
 
