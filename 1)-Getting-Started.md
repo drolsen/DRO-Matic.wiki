@@ -16,4 +16,5 @@ The very first screen the DROMatic OS will present you with on a freshly formatt
 Simply use the LCD keypad's up, down, left and right buttons to scroll through alpha/numerical characters and name your crop. Once you have your crops desired name, scroll to the done on screen and press select to start building your first crop. Building a crop can take up to about 20 - 30 seconds so please let finish before cutting power to Arduino.
 
 Once your first crop has been built you should be present with your corp's home screen where you are given a HUD of the current time/date, EC/PPM, and PH levels of your target water.
+
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/home-screen.jpg?raw=true)
