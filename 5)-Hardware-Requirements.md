@@ -155,8 +155,8 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$14.80 </td>
 </tr>
 <tr>
-<td colspan="3" style="text-align:right;">Total:</td>
-<td>$643.70 plus shipping</td>
+<td colspan="3"><span style="float:right;">Total:</span></td>
+<td>$643.70</td>
 </tr>
 </tbody>
 
