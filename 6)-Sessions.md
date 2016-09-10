@@ -1,11 +1,13 @@
+From a <a href="https://github.com/devinrayolsen/DROmatic/wiki/5)-Channel-Sessions">channel's session listing</a>, you are presented with all the configuration options one needs to configure a dose session.
+
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-amount.jpg)
-Here we can see a channel listing when selecting the system channels menu. You are allowed a max of 10 channels per crop cause well, there are only 10 doser pump/syringes.
-
-![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-delay-configuration.jpg)
-Once you have selected a channel from the system channels listing, you are presented with the menu called Channel Settings.
-
-![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-repeat-configuration.jpg)
-Once you have selected a channel from the system channels listing, you are presented with the menu called Channel Settings.
+Set the amount in ml this session will be dosing.
 
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-startdatetime.jpg)
-Once you have selected a channel from the system channels listing, you are presented with the menu called Channel Settings
+Set the date/time you wish this dosing session to start.
+
+![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-delay-configuration.jpg)
+Set how many seconds you would like to delay the start date/time for this dosing session.
+
+![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-repeat-configuration.jpg)
+Configure this session to be repeatable by never(default), hourly, daily, weekly, monthly and even yearly over X times. If set to repeat 10 times, weekly that means this dosing session would be repeated for 10 weeks before expiring. Alternatively you would have to setup 10 sessions by hand, each configured with the same settings to achieve a repeating feature. Lastly, the number of times you would like a session to repeat can be either a fixed number or forever, for infinite vs. fixed, scroll the 000x down one more till you see the setting of "inf" (for infinite).
