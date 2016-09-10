@@ -42,7 +42,7 @@
 The doser hardware must be hand built as there really is nothing commercially available as of this time that has 10 pumps and is within a DIY's budget. There are two paths to take when building your doser hardware, syringes or perstalic pumps. Each have their pros and cons, but here is the hardware list for both. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristalic pump approach is limited but concepts are the same and OS will work for both.
 
 ## The Syringe Doser Supplies
-The syringe doser approach is most likely going to be the most cost effective approach, but requires a LOT more craftsmanship and parts and a wood shop.
+The syringe doser approach is most likely going to be the most cost effective approach, but requires a LOT more craftsmanship, parts and a wood shop.
 
 <table>
 <thead>
