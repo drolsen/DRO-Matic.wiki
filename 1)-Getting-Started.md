@@ -1,3 +1,4 @@
+##Important
 **Before we can even get started using the DROMatic OS, it is VERY important to know that this started out as a DIY project, so the actual dosing hardware this OS controls is not commercially available. You too will need to build the doser your own before this OS even beings to make sense. If you are looking for information and examples of the actual doser hardware requirements and construction you can do so by going to our dosing hardware wiki page found here.**
 
 ***
@@ -16,7 +17,3 @@ The very first screen the DROMatic OS will present you with on a freshly formatt
 Simply use the LCD keypad's up, down, left and right buttons to scroll through alpha/numerical characters and name your crop. Once you have your crops desired name, scroll to the done on screen and press select to start building your first crop. Building a crop can take up to about 20 - 30 seconds so please let finish before cutting power to Arduino.
 
 Once your first crop has been built you should be present with your corp's home screen where you are given a HUD of the current time/date, EC/PPM, and PH levels of your target water.
-
-
-
-
