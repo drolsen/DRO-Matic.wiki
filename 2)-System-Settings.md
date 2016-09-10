@@ -27,9 +27,3 @@ Allows you to load new crop from your SD card.
 ## Delete Crop
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/system-delete.jpg?raw=true)
 Allows you to delete a crop from your SD card. (Except the currently loaded crop)
-
-
-
-
-
-
