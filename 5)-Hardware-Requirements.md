@@ -44,6 +44,10 @@ The doser hardware must be hand built as there really is nothing commercially av
 ## The Syringe Doser Supplies
 The syringe doser approach is most likely going to be the most cost effective approach, but requires a LOT more craftsmanship, parts and a wood shop.
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=vrFCVSegT5M
+" target="_blank"><img src="http://img.youtube.com/vi/vrFCVSegT5M/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 <table>
 <thead>
 <tr>
