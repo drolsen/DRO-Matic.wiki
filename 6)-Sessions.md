@@ -10,4 +10,6 @@ Set the date/time you wish this dosing session to start.
 Set how many seconds you would like to delay the start date/time for this dosing session.
 
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/session-repeat-configuration.jpg)
-Configure this session to be repeatable by never(default), hourly, daily, weekly, monthly and even yearly over X times. If set to repeat 10 times, weekly that means this dosing session would be repeated for 10 weeks before expiring. Alternatively you would have to setup 10 sessions by hand, each configured with the same settings to achieve a repeating feature. Lastly, the number of times you would like a session to repeat can be either a fixed number or forever, for infinite vs. fixed, scroll the 000x down one more till you see the setting of "inf" (for infinite).
+Configure this session to be repeatable by never(default), hourly, daily, weekly, monthly and even yearly over X times. 
+
+For instance if set to repeat 10 times, by weekly, that means the dosing session will be repeated for 10 weeks before expiring. Alternatively you could have 10 sessions setup by hand, each configured with the same settings to also achieve a repeating feature. Lastly, the number of times you would like a session to repeat can be either a fixed number or forever, for infinite vs. fixed, scroll the 000x down one more till you see the setting of "inf" (for infinite).
