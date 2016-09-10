@@ -1,12 +1,44 @@
 ## The OS minimum hardware requirements are as follows:
-| Hardware Name        | Image/URL            | Number               | Price                |
-| -------------------- |:--------------------:| --------------------:| --------------------:|
-| Arduino Mega 2560 R3 | <a href="https://www.amazon.com/gp/product/B016D5L7NY/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/517bETdtT4L.jpg" width="128"></a>       |       1       |       $15.99       |
-| LCD 16x2 DFRobot Keypad Shield       |       <a href="https://www.amazon.com/gp/product/B01C466H1S/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61XwiY78d3L._SX522_.jpg" width="128"></a>       |       1       |       $12.99       |
-| DS3231 RTC (real time clock) Chip       |       <a href="https://www.amazon.com/gp/product/B00SL0QWDU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61GHli1sjJL._SX522_.jpg" width="128"></a>       |       1       |       $5.98       |
-| Arduino Micro SD Card Adapter       | <a href="https://www.amazon.com/gp/product/B00HCB7VYS/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61oB9UmTXZL._SX522_.jpg" width="128"></a>       |       1       |       $2.98       |
-
-
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Image/URL</th>
+<th># of Units</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arduino Mega 2560 R3</td>
+<td><a href="https://www.amazon.com/gp/product/B016D5L7NY/"><img src="https://images-na.ssl-images-amazon.com/images/I/517bETdtT4L.jpg" width="128"></a></td>
+<td>1</td>
+<td>$15.99</td>
+</tr>
+<tr>
+<td>LCD 16x2 DFRobot Keypad Shield</td>
+<td><a href="https://www.amazon.com/gp/product/B01C466H1S/"><img src="https://images-na.ssl-images-amazon.com/images/I/61XwiY78d3L._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$12.99</td>
+</tr>
+<tr>
+<td>DS3231 RTC (real time clock) Chip</td>
+<td><a href="https://www.amazon.com/gp/product/B00SL0QWDU/"><img src="https://images-na.ssl-images-amazon.com/images/I/61GHli1sjJL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$5.98</td>
+</tr>
+<tr>
+<td>Arduino Micro SD Card Adapter</td>
+<td><a href="https://www.amazon.com/gp/product/B00HCB7VYS/"><img src="https://images-na.ssl-images-amazon.com/images/I/61oB9UmTXZL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$2.98</td>
+</tr>
+<tr>
+<td colspan="3">Total</td>
+<td>$37.94</td>
+</tr>
+</tbody>
+</table>
 The doser hardware must be hand built as there really is nothing commercially available as of this time that has 10 pumps and is within a DIY's budget. There are two paths to take when building your doser hardware, syringes or perstalic pumps. Each have their pros and cons, but here is the hardware list for both. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristalic pump approach is limited but concepts are the same and OS will work for both.
 
 ## The Syringe Doser Supplies
