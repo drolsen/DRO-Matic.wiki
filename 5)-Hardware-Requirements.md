@@ -191,5 +191,3 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$643.70</td>
 </tr>
 </tbody>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vrFCVSegT5M" frameborder="0" allowfullscreen></iframe>
