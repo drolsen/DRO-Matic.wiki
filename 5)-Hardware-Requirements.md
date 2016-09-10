@@ -141,36 +141,3 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$556.22</td>
 </tr>
 </tbody>
-
-## The Peristaltic Pump Doser Supplies:
-The Peristalic pump doser is going to require far less craftsmanship but will cost more.
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
