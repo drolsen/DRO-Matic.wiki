@@ -137,7 +137,15 @@ The syringe doser approach is most likely going to be the most cost effective ap
 <td>$10.50</td>
 </tr>
 <tr>
+<td>5/16 in. x 3 in. Black Carriage Bolt (3 per Pack)</td>
+<td><a href="http://www.homedepot.com/p/Everbilt-5-16-in-x-3-in-Black-Carriage-Bolt-3-per-Pack-18095/202034225"><img src="http://www.homedepot.com/catalog/productImages/400/04/0407aec8-07da-4f93-94a2-8e55bdbc2f2f_400.jpg" width="128"></a></td>
+<td>7</td>
+<td>$3.24</td>
+</tr>
+<tr>
 <td colspan="3">Total:</td>
 <td>$556.22</td>
 </tr>
 </tbody>
+
+
