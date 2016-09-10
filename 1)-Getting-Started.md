@@ -1,4 +1,4 @@
-##Important
+##<img src="http://www.freeiconspng.com/uploads/warning-icon-5.png" width="24"> Important
 **Before we can even get started using the DROMatic OS, it is VERY important to know that this started out as a DIY project, so the actual dosing hardware this OS controls is not commercially available. You too will need to build the doser your own before this OS even beings to make sense. If you are looking for information and examples of the actual doser hardware requirements and construction you can do so by going to our <a href="https://github.com/devinrayolsen/DROmatic/wiki/5)-Hardware-Requirements">dosing hardware wiki page found here</a>.**
 
 ##<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj5FD7n2dW-gIFsJOxrDS5DCbjt2N4p-sCdVmdKR-1VxOuo6TS" width="32"> Congratulations <img src="http://www.freeiconspng.com/uploads/celebration-icon-png-12.png" width="32">
