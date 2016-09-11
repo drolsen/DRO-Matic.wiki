@@ -7,8 +7,6 @@ If you have in fact already have finished building your dosing hardware, then I 
 ###1) Format SD
 First, lets format our MicroSD card using any OS of choice and then plug the SD card into your Arduino SD card adapter. Now you are ready to download a copy of the DRO-Matic OS from here on github. 
 
-![](https://github.com/devinrayolsen/DRO-Matic/blob/master/images/sd-card.jpg?raw=true)
-![](https://github.com/devinrayolsen/DRO-Matic/blob/master/images/sd-adapter.jpg?raw=true)
 ![](https://github.com/devinrayolsen/DRO-Matic/blob/master/images/format-window.jpg?raw=true)
 ###2) Compile OS
 Once downloaded, open up the DROMatic.ino file with either your own IDE (visual studio for example) or Arduino IDE. Compile/Upload the DROMatic.ino to your Arduino Mega 2560 and you should be ready to go.
