@@ -13,7 +13,7 @@ Found at the root menus; system settings allows you to configure the follow OS s
 ## Date/Time Configuration
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/system-datetime.jpg?raw=true)
 ![](https://github.com/devinrayolsen/DRO-Matic/blob/master/images/system-setdatetime.jpg?raw=true)
-Allows you to set the system's date and time. Once set you should never loose that configured time even if you loose power thanks to the RTC adapter. Use the up, down, left, right Key shield buttons to move around screen and change values. Once set, move cursor on screen to done option to save.
+Allows you to set the system's date and time. Use the up, down, left, right Key shield buttons to move around screen and change values. Once set, move cursor on screen to done option to save. Once set you should never loose that configured time even if you loose power thanks to the RTC adapter. 
 
 ## Number of Channels
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/images/system-numberchannels.jpg?raw=true)
