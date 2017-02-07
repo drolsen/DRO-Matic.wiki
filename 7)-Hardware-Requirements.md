@@ -41,8 +41,7 @@
 </table>
 The doser hardware must be hand built as there really is nothing commercially available (as of this time) that has 10 pumps and is within a "DIY's budget". There are two paths to take when building your doser hardware, syringes or peristaltic pumps; each have their pros and cons. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristaltic pump approach is limited but concepts are the same and OS will work for both.
 
-## The Syringe Doser Supplies
-The syringe doser approach is the least cost effective approach, and requires a LOT more craftsmanship, parts, measurements and yes even wood shop. So pick your doser project wisely.
+## The Construction of Doser Cabinet
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=vrFCVSegT5M
 " target="_blank"><img src="http://img.youtube.com/vi/vrFCVSegT5M/0.jpg" 
@@ -59,52 +58,52 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 </thead>
 <tbody>
 <tr>
-<td>5 stepper motors</td>
-<td><a href="#"><img src="https://images-na.ssl-images-amazon.com/images/I/51iavpQ606L.jpg" width="128"></a></td>
+<td>Coleman Cable 09719 9-Foot Replacement Cord</td>
+<td><a href="https://www.amazon.com/dp/B001OOMNAQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2CSC7L17RR5CP"><img src="https://images-na.ssl-images-amazon.com/images/I/41sPNa3l2YL._SL500_SL135_.jpg" width="128"></a></td>
 <td>2</td>
-<td>$58.00</td>
+<td>$8.14</td>
 </tr>
 <tr>
-<td>EasyDriver Stepper Motor Driver</td>
-<td><a href="https://www.amazon.com/gp/product/B018NFE3NI/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/51eWdBPbBbL.jpg" width="128"></a></td>
+<td>Omall (TM) 5Pairs 2.1mm x 5.5mm Female Male DC Power Plug Terminal Adapter for CCTV Cameras</td>
+<td><a href="https://www.amazon.com/dp/B00W058HHQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I17NBRB635JCDY"><img src="https://images-na.ssl-images-amazon.com/images/I/51KQFwqaL0L._SL500_SL135_.jpg" width="128"></a></td>
 <td>10</td>
-<td>$6.46</td>
+<td>$6.59</td>
 </tr>
 <tr>
-<td>10 pieces 100ML Plastic Reusable Syringe</td>
-<td><a href="https://www.amazon.com/gp/product/B00TF9FULQ/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41txM0una6L.jpg" width="128"></a></td>
+<td>Vktech 150pcs 2:1 Heat Shrink Tubing Tube Sleeving Wire Cable 8 Sizes 2-13mm Black</td>
+<td><a href="https://www.amazon.com/dp/B00EXLPLTW/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2VIFF5AO78VFF"><img src="https://images-na.ssl-images-amazon.com/images/I/41EwME1420L._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$20.48</td>
+<td>$7.92</td>
 </tr>
 <tr>
-<td>3 X MB-102 Breadboard</td>
-<td><a href="https://www.amazon.com/gp/product/B01DDI9N26/ref=oh_aui_detailpage_o03_s02?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/71mc%2BCvTzSL._SX522_.jpg" width="128"></a></td>
-<td>2</td>
-<td>$8.95</td>
+<td>uxcell 21M 68 Ft PE Polyethylene Spiral Wire Wrap Tube PC Manage Cable 6mm</td>
+<td><a href="https://www.amazon.com/dp/B008LTJLO8/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=IJJ6EIB96MDH6"><img src="https://images-na.ssl-images-amazon.com/images/I/51Jp05uAekL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$8.99</td>
 </tr>
 <tr>
-<td>Precision 608ZZ 8mm x 22mm x 7mm Double Shielded Premium Ball Bearing</td>
-<td><a href="https://www.amazon.com/gp/product/B00I508VXA/"><img src="https://images-na.ssl-images-amazon.com/images/I/41lmVWcKS9L.jpg" width="128"></a></td>
-<td>10</td>
-<td>$0.99</td>
+<td>RGBSIGHT 40FT 18 Gauge Single Color LED Strip Extension Cable 18AWG 2pin 2 Color Red Black Stand Wire Conductor for LED Ribbon Lamp Tape Lighting (40 Feet per Spool)</td>
+<td><a href="https://www.amazon.com/dp/B0154MAECC/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I260H2CT9LXOND"><img src="https://images-na.ssl-images-amazon.com/images/I/519K8A-QLiL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$12.99</td>
 </tr>
 <tr>
-<td>Elegoo 120pcs Multicolored Dupont Wires</td>
-<td><a href="https://www.amazon.com/gp/product/B01EV70C78/"><img src="https://images-na.ssl-images-amazon.com/images/I/71%2Bll-kPvoL._SX522_.jpg" width="128"></a></td>
+<td>ALITOVE 3.2ft 30 Pixels WS2812B Individual Addressable 5050 RGB LED Strip Dream Color Flexible Pixel Rope Light Non Waterproof 5V Black PCB For Party Wedding FestivalHolida​y Xmas Decoration</td>
+<td><a href="https://www.amazon.com/dp/B01M67ULKF/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I8MGP7V1HJMUN"><img src="https://images-na.ssl-images-amazon.com/images/I/51%2BV2QFf7vL._SL500_SL135_.jpg" width="128"></a></td>
 <td>4</td>
-<td>$8.68</td>
+<td>$8.99</td>
 </tr>
 <tr>
-<td>5Pairs 2.1mm x 5.5mm Female Male DC Power Plug Terminal Adapters</td>
-<td><a href="https://www.amazon.com/gp/product/B00W058HHQ/"><img src="https://images-na.ssl-images-amazon.com/images/I/51KQFwqaL0L.jpg" width="128"></a></td>
+<td>Pc Accessories - Connectors Pro 20 Feet IDC 10P 1.27mm Rainbow Color Flat Ribbon Cable 10 Conductors for 2.54mm Connectors 20-ft Pack</td>
+<td><a href="https://www.amazon.com/dp/B01E6Q7DIK/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I282ENU5QWYDHC"><img src="https://images-na.ssl-images-amazon.com/images/I/51NmDswsHlL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$6.99</td>
+<td>$9.88</td>
 </tr>
 <tr>
-<td>Arduino EC/PPM - PH Sensor</td>
-<td><a href="https://www.amazon.com/gp/product/B01FL10P6Q/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41AtnqDh3vL.jpg" width="128"></a></td>
-<td>2</td>
-<td>$69.00</td>
+<td>XLX 400Pcs 2.5mm Pitch 3 Pin JST SM Male / Female Plug Housing and Male / Female Pin Header Crimp Terminal Connector Assortment Kit ( 50 Set )</td>
+<td><a href="https://www.amazon.com/dp/B01JCEPARM/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I20PE9DX26NOJC&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/51sTLMbRZFL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$10.99</td>
 </tr>
 <tr>
 <td>SanDisk 8GB microSD</td>
@@ -119,40 +118,40 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <td>$3.99</td>
 </tr>
 <tr>
-<td>2 in. x 3 in. x 96 in.</td>
-<td><a href="http://www.homedepot.com/p/2-in-x-3-in-x-96-in-Select-Kiln-Dried-Whitewood-Stud-845000/100038668"><img src="http://www.homedepot.com/catalog/productImages/400/18/18dd713a-355e-470e-b283-6abafb3d1cdd_400.jpg" width="128"></a></td>
-<td>2</td>
-<td>$1.98</td>
-</tr>
-<tr>
-<td>Sanded Plywood (Common: 1/2 in. x 2 ft. x 4 ft.; Actual: 0.451 in. x 23.75 in. x 47.75 in.)</td>
-<td><a href="http://www.homedepot.com/p/Sanded-Plywood-Common-1-2-in-x-2-ft-x-4-ft-Actual-0-451-in-x-23-75-in-x-47-75-in-1502104/202089006"><img src="http://www.homedepot.com/catalog/productImages/400/b6/b62e918f-4501-4f51-8612-8b4b3a679fad_400.jpg" width="128"></a></td>
+<td>Lexan Sheet - Polycarbonate - .030" - 1/32" Thick, Clear, 12" x 12" Nominal</td>
+<td><a href="https://www.amazon.com/dp/B00520AR9C/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1A8ZSX24K8C8N&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41nzzBLrQTL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$15.25</td>
+<td>$5.16</td>
 </tr>
 <tr>
-<td>3/4 in. Zinc Plated Corner Braces (4-Pack)</td>
-<td><a href="http://www.homedepot.com/p/Everbilt-3-4-in-Zinc-Plated-Corner-Braces-4-Pack-13542/202950157"><img src="http://www.homedepot.com/catalog/productImages/400/7f/7f110291-0fa1-4b34-afeb-3869c0a74ca9_400.jpg" width="128"></a></td>
-<td>20</td>
-<td>$1.97</td>
+<td>Eaton TR1107W Tamper Resistant Decorator Duplex Receptacle with 15-Amp, 125-Volt, NEMA 5-15, White</td>
+<td><a href="https://www.amazon.com/dp/B001CE95O0/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3F8MCE8Q82YFG&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/414kQO7NUoL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$5.36</td>
 </tr>
 <tr>
-<td>3/8 in.-16 tpi x 24 in. Zinc-Plated Threaded Rod</td>
-<td><a href="http://www.homedepot.com/p/Everbilt-3-8-in-16-tpi-x-24-in-Zinc-Plated-Threaded-Rod-802167/204274007"><img src="http://www.homedepot.com/catalog/productImages/1000/f3/f39f2d97-f71c-4d2b-9808-3bc51c5af887_1000.jpg" width="128"></a></td>
+<td>DROK AC 85-264V/ DC 110-370V to DC 5V/12V 1A Isolated Switching Power Supply, AC to DC Power Transformer Adapter with Dual Output, 120V 110v ac to 12v DC Converter Support Wide-range AC DC Input</td>
+<td><a href="https://www.amazon.com/dp/B01LENMPUO/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3CZOW4ZCXGR93&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/514l2eyBQ7L._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$15.99</td>
+</tr>
+<tr>
+<td>32oz Natu​ral Cyli​nder Bott​les FDA Appr​oved</td>
+<td><a href="http://tinyurl​.com/h7c7dq5"><img src="https://uline-h.assetsadobe.com/is/image/content/dam/images/S/S20500/S-20076.jpg?$Medium$&iccEmbed=1&icc=AdobeRGB" width="128"></a></td>
 <td>2</td>
-<td>$1.97</td>
+<td>$11.40</td>
 </tr>
 <tr>
-<td>1/8 in. x 48 in. Plain Steel Cold Rolled Round Rod</td>
-<td><a href="http://www.homedepot.com/p/Everbilt-1-8-in-x-48-in-Plain-Steel-Cold-Rolled-Round-Rod-801567/204273942"><img src="http://www.homedepot.com/catalog/productImages/400/6b/6b738bf9-f238-46e7-a0ff-e2999d41ae3e_400.jpg" width="128"></a></td>
-<td>2</td>
-<td>$2.97</td>
+<td>Tygon Non-DEHP Laboratory, Food & Beverag​e and Vacuum Plastic Tubing, Clear, 2mm ID x 4mm OD, 15m Length</td>
+<td><a href="https://www.amazon.com/dp/B00FW80IQ6/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1QXAUYZIYOWYS"><img src="https://images-na.ssl-images-amazon.com/images/I/31Gy1lwmhEL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$27.65</td>
 </tr>
 <tr>
-<td>CycleMore 2 PCS Aluminum Flexible Z Axes Coupler 5mm x 8mm 5/16</td>
-<td><a href="https://www.amazon.com/gp/product/B017OSQUTK/"><img src="https://images-na.ssl-images-amazon.com/images/I/41sYRJqfzjL.jpg" width="128"></a></td>
-<td>5</td>
-<td>$9.89</td>
+<td>DIGITEN G1" Water Flow Hall Effect Sensor Switch Flow Meter Flowmeter Counter 1-60L/min</td>
+<td><a href="https://www.amazon.com/dp/B00VKAT7EE/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3JPOC5GTLVMMG"><img src="https://images-na.ssl-images-amazon.com/images/I/41QSf5HHPNL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$10.99</td>
 </tr>
 <tr>
 <td>2032 Battery Li-Ion Rechargeable Button Cell LR2032 2 pack</td>
@@ -161,36 +160,37 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <td>$4.79</td>
 </tr>
 <tr>
-<td>Female luer x 1/4" hose barb adapter, Nylon, 25/pk</td>
-<td><a href="https://www.amazon.com/gp/product/B003NV4WEI/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/21PNZM9-s1L.jpg" width="128"></a></td>
+<td>DIGITEN G3/4" Water Flow Hall Sensor Switch Flow Meter Flowmeter Counter 1-60L/min</td>
+<td><a href="https://www.amazon.com/dp/B00VKAT9VA/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1PIV1R5M00HCB"><img src="https://images-na.ssl-images-amazon.com/images/I/41luxQJSUHL._SL500_SL135_.jpg" width="128"></a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Amerock 143 Double Roller Catch - Zinc</td>
+<td><a href="https://www.amazon.com/dp/B00313DA4G/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2WH0RP7NDZM94"><img src="https://images-na.ssl-images-amazon.com/images/I/31mRjwAbwwL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$9.00</td>
-</tr>
-<tr>
-<td>Male luer with lock ring x 1/4" hose barb, nylon, pack of 25</td>
-<td><a href="https://www.amazon.com/gp/product/B003NV0ORW/"><img src="https://images-na.ssl-images-amazon.com/images/I/21DV6L97hzL.jpg" width="128"></a></td>
-<td>1</td>
-<td>$10.50</td>
-</tr>
-<tr>
-<td>5/16 in. x 3 in. Black Carriage Bolt (3 per Pack)</td>
-<td><a href="http://www.homedepot.com/p/Everbilt-5-16-in-x-3-in-Black-Carriage-Bolt-3-per-Pack-18095/202034225"><img src="http://www.homedepot.com/catalog/productImages/400/04/0407aec8-07da-4f93-94a2-8e55bdbc2f2f_400.jpg" width="128"></a></td>
-<td>7</td>
-<td>$3.24</td>
-</tr>
-<tr>
-<td>Dual Check Valve (Q-DVALVE)</td>
-<td><a href="http://us.bbraunoem.com/cps/rde/xchg/oem-bbraunoem-en-us/hs.xsl/products.html?prid=S5401086SN"><img src="http://us.bbraunoem.com/service-layer-core/res/public/thumbnail/BPG000000000000000100007818000000/4E0C1781174B07C0E1008000D40010994E0C1783174B07C0E1008000D4001099?vc=MS_OEM_EN_US&s=fa0c62f913cc61fb8b9686630bda4dbb" width="128"></a></td>
-<td>10</td>
-<td>$5</td>
+<td>$0.74</td>
 </tr>
 <tr>
 <td>SainSmart 16-Channel Relay Module</td>
-<td><a href="https://www.amazon.com/gp/product/B0057OC66U/ref=od_aui_detailpages00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/512QTIJ6KLL.jpg" width="128"></a></td>
+<td><a href="https://www.amazon.com/dp/B0057OC66U/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1E836IGSDAQNO&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/51Tm0V-KhJL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$14.80 </td>
+<td>$15.97</td>
 </tr>
 <tr>
+<td>Qunqi 400 tie point Experiment Mini Breadboard 5.5×8.2×0.85cm</td>
+<td><a href="https://www.amazon.com/dp/B0135IQ0ZC/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I312XHUMKSDGX0"><img src="https://images-na.ssl-images-amazon.com/images/I/51WCT63MUKL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$5.99</td>
+</tr>
+<tr>
+<td>uxcell Shelf Corner Cabniet Leg Fasterner Triangle Angle Bracket White 2Pcs</td>
+<td><a href="https://www.amazon.com/dp/B0147XLQWG/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1N8HFURX50E89"><img src="https://images-na.ssl-images-amazon.com/images/I/31sfOBZL4YL._SL500_SL135_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$6.59</td>
+</tr>
+<tr>
+
 <td colspan="3"><span style="float:right;">Total:</span></td>
 <td>$643.70</td>
 </tr>
