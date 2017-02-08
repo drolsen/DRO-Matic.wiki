@@ -60,13 +60,13 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>Coleman Cable 09719 9-Foot Replacement Cord</td>
 <td><a href="https://www.amazon.com/dp/B001OOMNAQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2CSC7L17RR5CP"><img src="https://images-na.ssl-images-amazon.com/images/I/41sPNa3l2YL._SL500_SL135_.jpg" width="128"></a></td>
-<td>2</td>
+<td>1</td>
 <td>$8.14</td>
 </tr>
 <tr>
 <td>Omall (TM) 5Pairs 2.1mm x 5.5mm Female Male DC Power Plug Terminal Adapter for CCTV Cameras</td>
 <td><a href="https://www.amazon.com/dp/B00W058HHQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I17NBRB635JCDY"><img src="https://images-na.ssl-images-amazon.com/images/I/51KQFwqaL0L._SL500_SL135_.jpg" width="128"></a></td>
-<td>10</td>
+<td>1</td>
 <td>$6.59</td>
 </tr>
 <tr>
@@ -90,7 +90,7 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>ALITOVE 3.2ft 30 Pixels WS2812B Individual Addressable 5050 RGB LED Strip Dream Color Flexible Pixel Rope Light Non Waterproof 5V Black PCB For Party Wedding FestivalHolida​y Xmas Decoration</td>
 <td><a href="https://www.amazon.com/dp/B01M67ULKF/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I8MGP7V1HJMUN"><img src="https://images-na.ssl-images-amazon.com/images/I/51%2BV2QFf7vL._SL500_SL135_.jpg" width="128"></a></td>
-<td>4</td>
+<td>1</td>
 <td>$8.99</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>Remington Industries 24UL1007SLDKIT UL1007 24 AWG Gauge Solid Hook-Up Wire Kit, 300V, 0.0201" Diameter, 25' Length</td>
 <td><a href="https://www.amazon.com/dp/B010IBYABA/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3TL9T4UB9JVR0"><img src="https://images-na.ssl-images-amazon.com/images/I/41mQFXgVGaL._SL500_SL135_.jpg" width="128"></a></td>
-<td></td>
+<td>1</td>
 <td>$17.30</td>
 </tr>
 <tr>
