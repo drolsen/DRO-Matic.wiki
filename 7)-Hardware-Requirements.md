@@ -156,8 +156,8 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>DIGITEN G3/4" Water Flow Hall Sensor Switch Flow Meter Flowmeter Counter 1-60L/min</td>
 <td><a href="https://www.amazon.com/dp/B00VKAT9VA/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1PIV1R5M00HCB"><img src="https://images-na.ssl-images-amazon.com/images/I/41luxQJSUHL._SL500_SL135_.jpg" width="128"></a></td>
-<td></td>
-<td></td>
+<td>1</td>
+<td>$19.99</td>
 </tr>
 <tr>
 <td>Amerock 143 Double Roller Catch - Zinc</td>
