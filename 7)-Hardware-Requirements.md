@@ -3,7 +3,7 @@ The doser hardware must be hand built as there really is nothing commercially av
 ## The Construction of Doser Cabinet
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=GlZHTMk3PBg
 " target="_blank"><img src="http://img.youtube.com/vi/GlZHTMk3PBg/0.jpg" 
-alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
+alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 
 ## Parts list:
 <table>
