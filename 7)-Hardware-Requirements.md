@@ -1,4 +1,11 @@
-## The OS minimum hardware requirements are as follows:
+The doser hardware must be hand built as there really is nothing commercially available (as of this time) that has 10 pumps and is within a "DIY's budget". There are two paths to take when building your doser hardware, syringes or peristaltic pumps; each have their pros and cons. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristaltic pump approach is limited but concepts are the same and OS will work for both.
+
+## The Construction of Doser Cabinet
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=GlZHTMk3PBg
+" target="_blank"><img src="http://img.youtube.com/vi/GlZHTMk3PBg/0.jpg" 
+alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
+
+## Parts list:
 <table>
 <thead>
 <tr>
@@ -8,7 +15,7 @@
 <th>Price</th>
 </tr>
 </thead>
-<tbody>Amerock 143 Double Roller Catch - Zinc
+<tbody>
 <tr>
 <td>Arduino Mega 2560 R3</td>
 <td><a href="https://www.amazon.com/gp/product/B016D5L7NY/"><img src="https://images-na.ssl-images-amazon.com/images/I/517bETdtT4L.jpg" width="128"></a></td>
@@ -37,26 +44,6 @@
 <td colspan="3">Total</td>
 <td>$37.94</td>
 </tr>
-</tbody>
-</table>
-The doser hardware must be hand built as there really is nothing commercially available (as of this time) that has 10 pumps and is within a "DIY's budget". There are two paths to take when building your doser hardware, syringes or peristaltic pumps; each have their pros and cons. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristaltic pump approach is limited but concepts are the same and OS will work for both.
-
-## The Construction of Doser Cabinet
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=vrFCVSegT5M
-" target="_blank"><img src="http://img.youtube.com/vi/vrFCVSegT5M/0.jpg" 
-alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
-
-<table>
-<thead>
-<tr>
-<th>Part</th>
-<th>Image/URL</th>
-<th># of Units</th>
-<th>Price</th>
-</tr>
-</thead>
-<tbody>
 <tr>
 <td>Coleman Cable 09719 9-Foot Replacement Cord</td>
 <td><a href="https://www.amazon.com/dp/B001OOMNAQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2CSC7L17RR5CP"><img src="https://images-na.ssl-images-amazon.com/images/I/41sPNa3l2YL._SL500_SL135_.jpg" width="128"></a></td>
