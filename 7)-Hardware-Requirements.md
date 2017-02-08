@@ -291,14 +291,6 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 
 <tr>
-<td>Lexan Sheet - Polycarbonate - .030" - 1/32" Thick, Clear, 12" x 12" Nominal</td>
-<td><a href="https://www.amazon.com/dp/B00520AR9C/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1A8ZSX24K8C8N&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41nzzBLrQTL._SL500_SL135_.jpg" width="128"></a></td>
-<td>1</td>
-<td>$5.36</td>
-</tr>
-<tr>
-
-<tr>
 <td>DROK AC 85-264V/ DC 110-370V to DC 5V/12V 1A Isolated Switching Power Supply, AC to DC Power Transformer Adapter with Dual Output, 120V 110v ac to 12v DC Converter Support Wide-range AC DC Input</td>
 <td><a href="https://www.amazon.com/dp/B01LENMPUO/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3CZOW4ZCXGR93&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/514l2eyBQ7L._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
