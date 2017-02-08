@@ -120,7 +120,7 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>Eaton TR1107W Tamper Resistant Decorator Duplex Receptacle with 15-Amp, 125-Volt, NEMA 5-15, White</td>
 <td><a href="https://www.amazon.com/dp/B001CE95O0/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3F8MCE8Q82YFG&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/414kQO7NUoL._SL500_SL135_.jpg" width="128"></a></td>
-<td>1</td>
+<td>2</td>
 <td>$5.36</td>
 </tr>
 <tr>
