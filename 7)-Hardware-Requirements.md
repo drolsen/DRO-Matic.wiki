@@ -132,7 +132,7 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 <td>32oz Natu​ral Cyli​nder Bott​les FDA Appr​oved</td>
 <td><a href="http://tinyurl​.com/h7c7dq5"><img src="https://uline-h.assetsadobe.com/is/image/content/dam/images/S/S20500/S-20076.jpg?$Medium$&iccEmbed=1&icc=AdobeRGB" width="128"></a></td>
-<td>2</td>
+<td>1</td>
 <td>$11.40</td>
 </tr>
 <tr>
