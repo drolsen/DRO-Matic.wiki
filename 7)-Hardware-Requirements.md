@@ -259,14 +259,6 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 
 <tr>
-<td>Vktech 150pcs 2:1 Heat Shrink Tubing Tube Sleeving Wire Cable 8 Sizes 2-13mm Black</td>
-<td><a href="https://www.amazon.com/dp/B00EXLPLTW/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2VIFF5AO78VFF"><img src="https://images-na.ssl-images-amazon.com/images/I/41EwME1420L._SL500_SL135_.jpg" width="128"></a></td>
-<td>1</td>
-<td>$7.92</td>
-</tr>
-<tr>
-
-<tr>
 <td>uxcell 21M 68 Ft PE Polyethylene Spiral Wire Wrap Tube PC Manage Cable 6mm</td>
 <td><a href="https://www.amazon.com/dp/B008LTJLO8/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=IJJ6EIB96MDH6"><img src="https://images-na.ssl-images-amazon.com/images/I/51Jp05uAekL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
