@@ -259,14 +259,6 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 <tr>
 
 <tr>
-<td>uxcell 21M 68 Ft PE Polyethylene Spiral Wire Wrap Tube PC Manage Cable 6mm</td>
-<td><a href="https://www.amazon.com/dp/B008LTJLO8/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=IJJ6EIB96MDH6"><img src="https://images-na.ssl-images-amazon.com/images/I/51Jp05uAekL._SL500_SL135_.jpg" width="128"></a></td>
-<td>1</td>
-<td>$8.99</td>
-</tr>
-<tr>
-
-<tr>
 <td>RGBSIGHT 40FT 18 Gauge Single Color LED Strip Extension Cable 18AWG 2pin 2 Color Red Black Stand Wire Conductor for LED Ribbon Lamp Tape Lighting (40 Feet per Spool)</td>
 <td><a href="https://www.amazon.com/dp/B0154MAECC/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I260H2CT9LXOND"><img src="https://images-na.ssl-images-amazon.com/images/I/519K8A-QLiL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
