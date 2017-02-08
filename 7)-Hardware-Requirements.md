@@ -266,6 +266,23 @@ alt="Automatic Nutrient Doser" width="700" height="420" border="10" /></a>
 </tr>
 <tr>
 
+<tr>
+<td>14 Gauge 50'FT Spool Remote Wire Copper Clad Single Conductor 6 Primary Colors</td>
+<td><a href="https://www.amazon.com/dp/B01JM8J7CW/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2JF9E13ANT1GV"><img src="https://images-na.ssl-images-amazon.com/images/I/51Nlb7nzDGL._SL500_SS110_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$28.95</td>
+</tr>
+<tr>
+
+
+<tr>
+<td>Ideal In-Sure Orange 3-Port Push-In Wire Connectors</td>
+<td><a href="https://www.amazon.com/dp/B00P225AUQ/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3AHWKLRP8S36G"><img src="https://images-na.ssl-images-amazon.com/images/I/510BYV20yoL._SL500_SS110_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$19.99</td>
+</tr>
+<tr>
+
 <td colspan="3"><span style="float:right;">Total:</span></td>
 <td>$643.70</td>
 </tr>
