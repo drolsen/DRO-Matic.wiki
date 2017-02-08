@@ -40,10 +40,14 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>1</td>
 <td>$2.98</td>
 </tr>
+
 <tr>
-<td colspan="3">Total</td>
-<td>$37.94</td>
+<td>Dosing Pump 12V DC Peristaltic Liquid Pump Hose Pump Dosing Head for Aquarium Lab Analytical Water (Black)</td>
+<td><a href="https://www.amazon.com/dp/B01HRPKB0O/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=IUPK0XR4X778G&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/519u4L225rL._SL500_SL135_.jpg" width="128"></a></td>
+<td>10</td>
+<td>$139.90</td>
 </tr>
+
 <tr>
 <td>Coleman Cable 09719 9-Foot Replacement Cord</td>
 <td><a href="https://www.amazon.com/dp/B001OOMNAQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2CSC7L17RR5CP"><img src="https://images-na.ssl-images-amazon.com/images/I/41sPNa3l2YL._SL500_SL135_.jpg" width="128"></a></td>
