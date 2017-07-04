@@ -1,7 +1,7 @@
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Timers.jpg?raw=true)
 
 Found at the root menus; timer settings allows you to configure the follow OS settings:
-- Receptical Start/End Times
+- Receptacle Start/End Times
 
 ## Start/End Times
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Timers_Recepticals.jpg?raw=true)
