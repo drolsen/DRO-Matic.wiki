@@ -1,18 +1,18 @@
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/channel-settings.jpg)
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Channels.jpg)
 Channel settings (<a href="https://github.com/devinrayolsen/DROmatic/wiki/3)-System-Channels">found under single channels listing</a>) allows you to configure the follow channel settings:
 
-- Size of Channel (ml)
-- Number of Channel's Dosing Sessions
-- Calibrate Channel
+- Regimens (ml) Configuration
+- Pump Calibration
+- Dosing Delay Between Pumps
 
-## Size(ml) of Channel
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/size-of-channel.jpg)
-Configure the max size of a channel in ml. Doses will be divided by this number until desired dosing amount is reached.
+## Regimens (ml) Configuration
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Channel_RegimenConfig.jpg)
+Allows you to configure the dosed amount (ml) for a particular channel over a given regimen.
 
-## Number of Sessions
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/number-of-sessions.jpg)
-Set the number of dosing sessions this channel will have over the entire life of the crop.
+## Pump Calibration
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Channel_PumpCalibrate.jpg)
+Allows you to set the pump ammount (ml) per minute depending on your build's peristaltic pump manufacturer. Default is 100ml per min.
 
-## Channel Calibration
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/channel-calibration.jpg)
-Calibrates a channel motor's number of turns it takes to reach the channel's configured max size (also found under channel settings)
+## Dosing Delay Between Pumps
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Channel_DosingDelay.jpg)
+Allows you to configure how long of a delay the OS should take between dosings of each channel pump. Default is 2 minutes, so this means after each channel has dosed it's configured ml for a given regimen, it will wait 2mins before proceeding onto the next channel's dosing.
