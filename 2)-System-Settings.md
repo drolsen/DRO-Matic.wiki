@@ -2,12 +2,9 @@
 
 Found at the root menus; system settings allows you to configure the follow OS settings:
 - Date/Time Configuration
-- Number of Channels
 - EC/PPM Range Configuration
-- PH Range/Channel Configuration
-- Build New Crops on SD Card
-- Load Crops from SD Card
-- Delete Crops from SD Card
+- PH Probes Calibration
+- EC Probes Calibration
 
 
 ## Date/Time Configuration
