@@ -1,4 +1,4 @@
-The doser hardware must be hand built as there really is nothing commercially available (as of this time) that has 10 pumps and is within a "DIY's budget". There are two paths to take when building your doser hardware, syringes or peristaltic pumps; each have their pros and cons. Please note, I the author went with the syringe approach and is why I reference it in my videos, so my knowledge on the peristaltic pump approach is limited but concepts are the same and OS will work for both.
+The doser hardware must be hand built, as there really is nothing commercially available (as of this time) that has 10 pumps and / or has as many features available for full hydroponic automation. If you are serious about doing full hydropnic automation, you either pay an existing manufacture for this kind of setup and hope you get all the features you need, or build your self and know you have the features you want. THIS IS NOT, I REPEAT NOT A CHEAP PROJECT BUILD!.. BUT NEITHER IS ANYTHING HYDROPONICS.
 
 ## The Construction of Doser Cabinet
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=GlZHTMk3PBg
