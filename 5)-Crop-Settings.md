@@ -1,4 +1,4 @@
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/System.jpg?raw=true)
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Crops.jpg?raw=true)
 
 Found at the root menus; system settings allows you to configure the follow OS settings:
 - Date/Time Configuration
