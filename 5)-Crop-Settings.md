@@ -7,13 +7,13 @@ Found at the root menus; system settings allows you to configure the follow OS s
 - Load Crop
 - Delete Crop
 
-## EC/PPM Range Configuration
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Crop_ECRange.jpg?raw=true)
-Allows you to configure the min and max EC/PPM range you would like your doser to be withing over your total solutions used.
-
 ## PH Range Configuration
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Crop_PHRange.jpg?raw=true)
-Allows you to configure the PH range you like your dosed water to always be within. The PH feature is not session based but rather realtime and will continuously keep your target water within this configured PH range. To use this feature you not only must use PH range but also configure what channels are your PH up and PH down solutions.
+Allows you to configure the PH range you like your plant water and dosed water to be within. The PH feature is not session based, but rather realtime and will continuously keep your target water within this configured PH range.
+
+## EC/PPM Range Configuration
+![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Crop_ECRange.jpg?raw=true)
+Allows you to configure the min and max EC/PPM range you would the system to monitor your plant water within. If system finds plant water falling out of configured range, it will micro dose plant water with top off water.
 
 ## New Crop
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Crop_New.jpg?raw=true)
