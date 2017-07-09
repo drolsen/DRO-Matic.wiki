@@ -1,6 +1,6 @@
 The doser hardware must be hand built, as there really is nothing commercially available (as of this time) that has 10 pumps and / or has as many features available for full hydroponic automation. If you are serious about doing full hydropnic automation, you either pay an existing manufacture for this kind of setup and hope you get all the features you need, or build your self and know you have the features you want. THIS IS NOT, I REPEAT NOT A CHEAP PROJECT BUILD!.. BUT NEITHER IS ANYTHING HYDROPONICS.
 
-## The Construction of Doser Cabinet (click pic to play video)
+## The Construction of Doser Cabinet (click to play video)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=GlZHTMk3PBg
 " target="_blank"><img src="http://img.youtube.com/vi/GlZHTMk3PBg/0.jpg" 
 alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
