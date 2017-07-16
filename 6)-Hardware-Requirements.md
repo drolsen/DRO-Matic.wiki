@@ -183,6 +183,62 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
+<td>Printer Extension Cable USB 2.0 B Adapter Male to Female Connections 90 Degree Socket Right Angled Scanner Cord with Screw Panel Mount 0.5m</td>
+<td><a href="https://www.amazon.com/gp/product/B071P2BGK5/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61D2q14zT3L._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$7.99</td>
+</tr>
+<tr>
+
+<tr>
+<td>ABL HEATSINKS 510AB0500MB(TO3) HEAT SINK</td>
+<td><a href="https://www.amazon.com/gp/product/B00DK84ZMI/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/513WkKPXoOL.jpg" width="128"></a></td>
+<td>1</td>
+<td>$13.90</td>
+</tr>
+<tr>
+
+<tr>
+<td>uxcell 10 Pcs 15mm x 15mm x 6mm Aluminum Heatsink for IC MOSFET SCR Component</td>
+<td><a href="https://www.amazon.com/gp/product/B00GWFMCHQ/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/51hIFzC8%2BFL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$6.86</td>
+</tr>
+<tr>
+
+<tr>
+<td>Regulator Transistor Kit T0-220 Package(L7805, L7806, L7808, L7809, L7812, L7815, L7824, L7905, L7906, L7908, L7909, L7912, L7915, LM317)</td>
+<td><a href="https://www.amazon.com/gp/product/B01LZI4J06/ref=oh_aui_search_detailpage?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41UspTBnUML.jpg" width="128"></a></td>
+<td>1</td>
+<td>$29.99</td>
+</tr>
+<tr>
+
+<tr>
+<td>20pcs 1N4007 1A 1000V Through Hole Axial Rectifier Blocking Diode</td>
+<td><a href="https://www.amazon.com/20pcs-1N4007-Through-Rectifier-Blocking/dp/B00W17LOBO/ref=sr_1_1?ie=UTF8&qid=1500163485&sr=8-1&keywords=1N4007+diodes"><img src="https://images-na.ssl-images-amazon.com/images/I/41O7kzb1hGL.jpg" width="128"></a></td>
+<td>1</td>
+<td>$4.38</td>
+</tr>
+<tr>
+
+<tr>
+<td>Conwork 10-Pack BNC Male & Female Connector Adapter With Solderless Screw Terminal for Balun CCTV Surveillance Camera Accessories, RG59 RG6 Video Coaxial Cable</td>
+<td><a href="https://www.amazon.com/gp/product/B071Y1SY8Y/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/71cGOx9D6vL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$6.99</td>
+</tr>
+<tr>
+
+<tr>
+<td></td>
+<td><a href=""><img src="" width="128"></a></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+
+<tr>
 <td>Whitebox Tentacle Shield</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/components/tentacle-shield.html"><img src="https://www.atlas-scientific.com/_images/component_images/tentacle-shield.jpg" width="128"></a></td>
 <td>1</td>
