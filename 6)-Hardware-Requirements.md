@@ -346,6 +346,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <td colspan="3"><span style="float:right;">Total:</span></td>
-<td>$779.24</td>
+<td>$1291.30 (not including shipping)</td>
 </tr>
 </tbody>
