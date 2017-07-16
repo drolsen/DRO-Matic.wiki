@@ -183,14 +183,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
-<td>AtlasScientific EC Probes</td>
-<td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
-<td>2</td>
-<td>$126.00</td>
-</tr>
-<tr>
-
-<tr>
 <td>Whitebox Tentacle Shield</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/components/tentacle-shield.html"><img src="https://www.atlas-scientific.com/_images/component_images/tentacle-shield.jpg" width="128"></a></td>
 <td>1</td>
@@ -199,8 +191,16 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
+<td>AtlasScientific EC Probes</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
+<td>2</td>
+<td>$126.00</td>
+</tr>
+<tr>
+
+<tr>
 <td>AtlasScientific EZO pH Circuit</td>
-<td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html"><img src="https://www.atlas-scientific.com/_images/large_images/circuits/ezo-ph.png" width="128"></a></td>
+<td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html"><img src="https://www.atlas-scientific.com/_images/circuit_images/ph-circuit-large.jpg" width="128"></a></td>
 <td>2</td>
 <td>$38.00</td>
 </tr>
