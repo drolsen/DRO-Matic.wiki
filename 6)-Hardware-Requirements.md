@@ -4,6 +4,9 @@ The doser hardware must be hand built, as there really is nothing commercially a
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=GlZHTMk3PBg
 " target="_blank"><img src="http://img.youtube.com/vi/GlZHTMk3PBg/0.jpg" 
 alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=qz0-sktose0
+" target="_blank"><img src="http://img.youtube.com/vi/qz0-sktose0/0.jpg" 
+alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 
 ## Wiring Breadboard Schematic
 <a href="https://github.com/devinrayolsen/DRO-Matic/blob/master/Docs/images/DRO-Matic_BreadboardSchematic.jpg?raw=true" target="_blank">Click here to see basic wiring schematic.</a> Please note this schematic does not show the Whiteboxes Tentacle Shield that stacks between Arduino and LCD shield, but does show the AtlasScientific circuits / BNC connections for pH and EC sensors.
