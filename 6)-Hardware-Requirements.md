@@ -122,7 +122,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 </tr>
 <tr>
 <td>GEREE AC DC Power Module Supply Isolation module Input AC85-265V to 12V 3A MAX output</td>
-<td><a href="https://www.amazon.com/dp/B01LENMPUO/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3CZOW4ZCXGR93&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61eFDTzDmwL._SX522_.jpg" width="128"></a></td>
+<td><a href="https://www.amazon.com/gp/product/B00RE11C2I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61eFDTzDmwL._SX522_.jpg" width="128"></a></td>
 <td>1</td>
 <td>$10.97</td>
 </tr>
@@ -171,7 +171,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 <td>Qunqi 400 tie point Experiment Mini Breadboard 5.5×8.2×0.85cm</td>
 <td><a href="https://www.amazon.com/dp/B0135IQ0ZC/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I312XHUMKSDGX0"><img src="https://images-na.ssl-images-amazon.com/images/I/51WCT63MUKL._SL500_SL135_.jpg" width="128"></a></td>
-<td>1</td>
+<td>2</td>
 <td>$5.99</td>
 </tr>
 <tr>
@@ -182,30 +182,56 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 </tr>
 <tr>
 
+<tr>
+<td>AtlasScientific EC Probes</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
+<td>2</td>
+<td>$126.00</td>
+</tr>
+<tr>
 
 <tr>
-<td>VELCRO Brand - Industrial Strength - 2" x 4' - Black</td>
-<td><a href="https://www.amazon.com/dp/B00006IC2T/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3Q40GPYSH9SSH&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41aUGptY59L._SL500_SL135_.jpg" width="128"></a></td>
+<td>Whitebox Tentacle Shield</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/components/tentacle-shield.html"><img src="https://www.atlas-scientific.com/_images/component_images/tentacle-shield.jpg" width="128"></a></td>
 <td>1</td>
-<td>$9.47</td>
+<td>$115.00</td>
 </tr>
 <tr>
 
 <tr>
-<td>Arduino EC Sensor</td>
-<td><a href="https://www.amazon.com/dp/B01FL10P6Q/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1FVXM38FMA0SM"><img src="https://images-na.ssl-images-amazon.com/images/I/41AtnqDh3vL._SL500_SL135_.jpg" width="128"></a></td>
+<td>AtlasScientific EZO pH Circuit</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html"><img src="https://www.atlas-scientific.com/_images/large_images/circuits/ezo-ph.png" width="128"></a></td>
 <td>2</td>
-<td>$138.00</td>
+<td>$38.00</td>
 </tr>
 <tr>
 
 <tr>
-<td>Arduino pH Sensor</td>
-<td><a href="https://www.amazon.com/dp/B01BNG41KO/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2FDX10AWAN2VX"><img src="https://images-na.ssl-images-amazon.com/images/I/41lsZ6MXDXL._SL500_SL135_.jpg" width="128"></a></td>
+<td>AtlasScientific pH Probes</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/probes/ph_probe.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ph_box.png" width="128"></a></td>
 <td>2</td>
-<td>$79.98</td>
+<td>$72.00</td>
 </tr>
 <tr>
+
+<tr>
+<td>AtlasScientific EZO EC Circuit</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ec.html"><img src="https://www.atlas-scientific.com/_images/circuit_images/ec-circuit-large.jpg" width="128"></a></td>
+<td>2</td>
+<td>$58.00</td>
+</tr>
+<tr>
+
+<tr>
+<td>AtlasScientific EC Probes</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
+<td>2</td>
+<td>$126.00</td>
+</tr>
+<tr>
+
+
+
 
 <tr>
 <td>Remington Industries 24UL1007SLDKIT UL1007 24 AWG Gauge Solid Hook-Up Wire Kit, 300V, 0.0201" Diameter, 25' Length</td>
