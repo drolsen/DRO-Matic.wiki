@@ -345,7 +345,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 </tr>
 <tr>
 
-<td colspan="3"><span style="float:right;">Total <sub>(not including shipping)</sub>:</span></td>
+<td colspan="3"><span style="float:right;">Total <sup>(not including shipping)</sup>:</span></td>
 <td>$1291.30</td>
 </tr>
 </tbody>
