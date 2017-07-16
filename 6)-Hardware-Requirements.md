@@ -103,6 +103,13 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$10.99</td>
 </tr>
 <tr>
+<td>Conwork 10-Pack BNC Male & Female Connector Adapter With Solderless Screw Terminal for Balun CCTV Surveillance Camera Accessories, RG59 RG6 Video Coaxial Cable</td>
+<td><a href="https://www.amazon.com/gp/product/B071Y1SY8Y/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/71cGOx9D6vL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$6.99</td>
+</tr>
+<tr>
+<tr>
 <td>SanDisk 8GB microSD</td>
 <td><a href="https://www.amazon.com/gp/product/B00488G6P8/"><img src="https://images-na.ssl-images-amazon.com/images/I/21neZs3b4zL.jpg" width="128"></a></td>
 <td>1</td>
@@ -223,22 +230,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
-<td>Conwork 10-Pack BNC Male & Female Connector Adapter With Solderless Screw Terminal for Balun CCTV Surveillance Camera Accessories, RG59 RG6 Video Coaxial Cable</td>
-<td><a href="https://www.amazon.com/gp/product/B071Y1SY8Y/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/71cGOx9D6vL._SX522_.jpg" width="128"></a></td>
-<td>1</td>
-<td>$6.99</td>
-</tr>
-<tr>
-
-<tr>
-<td></td>
-<td><a href=""><img src="" width="128"></a></td>
-<td>1</td>
-<td></td>
-</tr>
-<tr>
-
-<tr>
 <td>Whitebox Tentacle Shield</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/components/tentacle-shield.html"><img src="https://www.atlas-scientific.com/_images/component_images/tentacle-shield.jpg" width="128"></a></td>
 <td>1</td>
@@ -247,18 +238,10 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
-<td>AtlasScientific EC Probes</td>
-<td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
-<td>2</td>
-<td>$126.00</td>
-</tr>
-<tr>
-
-<tr>
 <td>AtlasScientific EZO pH Circuit</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html"><img src="https://www.atlas-scientific.com/_images/circuit_images/ph-circuit-large.jpg" width="128"></a></td>
 <td>2</td>
-<td>$38.00</td>
+<td>$76.00</td>
 </tr>
 <tr>
 
@@ -266,7 +249,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>AtlasScientific pH Probes</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/probes/ph_probe.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ph_box.png" width="128"></a></td>
 <td>2</td>
-<td>$72.00</td>
+<td>$144.00</td>
 </tr>
 <tr>
 
@@ -274,7 +257,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>AtlasScientific EZO EC Circuit</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ec.html"><img src="https://www.atlas-scientific.com/_images/circuit_images/ec-circuit-large.jpg" width="128"></a></td>
 <td>2</td>
-<td>$58.00</td>
+<td>$116.00</td>
 </tr>
 <tr>
 
@@ -282,7 +265,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>AtlasScientific EC Probes</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
 <td>2</td>
-<td>$126.00</td>
+<td>$252.00</td>
 </tr>
 <tr>
 
