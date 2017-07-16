@@ -121,10 +121,10 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$5.36</td>
 </tr>
 <tr>
-<td>DROK AC 85-264V/ DC 110-370V to DC 5V/12V 1A Isolated Switching Power Supply, AC to DC Power Transformer Adapter with Dual Output, 120V 110v ac to 12v DC Converter Support Wide-range AC DC Input</td>
-<td><a href="https://www.amazon.com/dp/B01LENMPUO/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3CZOW4ZCXGR93&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/514l2eyBQ7L._SL500_SL135_.jpg" width="128"></a></td>
+<td>GEREE AC DC Power Module Supply Isolation module Input AC85-265V to 12V 3A MAX output</td>
+<td><a href="https://www.amazon.com/dp/B01LENMPUO/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3CZOW4ZCXGR93&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/61eFDTzDmwL._SX522_.jpg" width="128"></a></td>
 <td>1</td>
-<td>$15.99</td>
+<td>$10.97</td>
 </tr>
 <tr>
 <td>32oz Natu​ral Cyli​nder Bott​les FDA Appr​oved</td>
