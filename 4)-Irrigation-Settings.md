@@ -22,7 +22,3 @@ Allows you to calibrate each of the two required flow meters for your system dep
 ## Top Off Concentrate
 ![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Irrigation_TopOffConcentrate.jpg?raw=true)
 Allows you to configure the concentration level of regimen's configured dosing ml for top off water (water fed to plants during full feedings).
-
-## Top Off Amount
-![](https://github.com/devinrayolsen/DROmatic/blob/master/Docs/images/Irrigation_TopoffAmount.jpg?raw=true)
-Allows you to configure the total amount (in gallons) of top off water you wish the OS to feed plants when auto correcting plant water's EC levels.
