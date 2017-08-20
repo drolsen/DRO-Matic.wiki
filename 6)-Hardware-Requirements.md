@@ -242,15 +242,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$76.00</td>
 </tr>
 <tr>
-
-<tr>
-<td>AtlasScientific pH Probes</td>
-<td><a href="https://www.atlas-scientific.com/product_pages/probes/ph_probe.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ph_box.png" width="128"></a></td>
-<td>2</td>
-<td>$144.00</td>
-</tr>
-<tr>
-
 <tr>
 <td>AtlasScientific EZO EC Circuit</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/circuits/ezo_ec.html"><img src="https://www.atlas-scientific.com/_images/circuit_images/ec-circuit-large.jpg" width="128"></a></td>
@@ -258,7 +249,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$116.00</td>
 </tr>
 <tr>
-
 <tr>
 <td>AtlasScientific EC Probes</td>
 <td><a href="https://www.atlas-scientific.com/product_pages/probes/ec_k1-0.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ec_k1-0.png" width="128"></a></td>
@@ -266,10 +256,13 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$252.00</td>
 </tr>
 <tr>
-
-
-
-
+<tr>
+<td>AtlasScientific pH Probes</td>
+<td><a href="https://www.atlas-scientific.com/product_pages/probes/ph_probe.html"><img src="https://www.atlas-scientific.com/_images/large_images/probes/ph_box.png" width="128"></a></td>
+<td>2</td>
+<td>$144.00</td>
+</tr>
+<tr>
 <tr>
 <td>Remington Industries 24UL1007SLDKIT UL1007 24 AWG Gauge Solid Hook-Up Wire Kit, 300V, 0.0201" Diameter, 25' Length</td>
 <td><a href="https://www.amazon.com/dp/B010IBYABA/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3TL9T4UB9JVR0"><img src="https://images-na.ssl-images-amazon.com/images/I/41mQFXgVGaL._SL500_SL135_.jpg" width="128"></a></td>
