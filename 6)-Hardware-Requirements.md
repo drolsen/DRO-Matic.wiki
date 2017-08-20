@@ -41,19 +41,17 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$5.98</td>
 </tr>
 <tr>
-<td>Arduino Micro SD Card Adapter</td>
-<td><a href="https://www.amazon.com/gp/product/B00HCB7VYS/"><img src="https://images-na.ssl-images-amazon.com/images/I/61oB9UmTXZL._SX522_.jpg" width="128"></a></td>
+<td>2032 Battery Li-Ion Rechargeable Button Cell LR2032 2 pack</td>
+<td><a href="https://www.amazon.com/gp/product/B0058E94O6/"><img src="https://images-na.ssl-images-amazon.com/images/I/11lqbDdBkML.jpg" width="128"></a></td>
 <td>1</td>
-<td>$2.98</td>
+<td>$4.79</td>
 </tr>
-
 <tr>
 <td>Dosing Pump 12V DC Peristaltic Liquid Pump Hose Pump Dosing Head for Aquarium Lab Analytical Water (Black)</td>
 <td><a href="https://www.amazon.com/dp/B01HRPKB0O/ref=wl_it_dp_o_pC_S_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=IUPK0XR4X778G&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/519u4L225rL._SL500_SL135_.jpg" width="128"></a></td>
 <td>10</td>
 <td>$139.90</td>
 </tr>
-
 <tr>
 <td>Coleman Cable 09719 9-Foot Replacement Cord</td>
 <td><a href="https://www.amazon.com/dp/B001OOMNAQ/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I2CSC7L17RR5CP"><img src="https://images-na.ssl-images-amazon.com/images/I/41sPNa3l2YL._SL500_SL135_.jpg" width="128"></a></td>
@@ -116,6 +114,12 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$6.41</td>
 </tr>
 <tr>
+<td>Arduino Micro SD Card Adapter</td>
+<td><a href="https://www.amazon.com/gp/product/B00HCB7VYS/"><img src="https://images-na.ssl-images-amazon.com/images/I/61oB9UmTXZL._SX522_.jpg" width="128"></a></td>
+<td>1</td>
+<td>$2.98</td>
+</tr>
+<tr>
 <td>Lexan Sheet - Polycarbonate - .030" - 1/32" Thick, Clear, 12" x 12" Nominal</td>
 <td><a href="https://www.amazon.com/dp/B00520AR9C/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I1A8ZSX24K8C8N&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41nzzBLrQTL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
@@ -134,7 +138,7 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td>$10.97</td>
 </tr>
 <tr>
-<td>32oz Natu​ral Cyli​nder Bott​les FDA Appr​oved</td>
+<td>32oz Natu​ral Cyli​nder Bott​les FDA Appr​oved.</td>
 <td><a href="http://tinyurl​.com/h7c7dq5"><img src="https://uline-h.assetsadobe.com/is/image/content/dam/images/S/S20500/S-20076.jpg?$Medium$&iccEmbed=1&icc=AdobeRGB" width="128"></a></td>
 <td>1</td>
 <td>$11.40</td>
@@ -150,12 +154,6 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <td><a href="https://www.amazon.com/dp/B00VKAT7EE/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I3JPOC5GTLVMMG"><img src="https://images-na.ssl-images-amazon.com/images/I/41QSf5HHPNL._SL500_SL135_.jpg" width="128"></a></td>
 <td>1</td>
 <td>$10.99</td>
-</tr>
-<tr>
-<td>2032 Battery Li-Ion Rechargeable Button Cell LR2032 2 pack</td>
-<td><a href="https://www.amazon.com/gp/product/B0058E94O6/"><img src="https://images-na.ssl-images-amazon.com/images/I/11lqbDdBkML.jpg" width="128"></a></td>
-<td>1</td>
-<td>$4.79</td>
 </tr>
 <tr>
 <td>DIGITEN G3/4" Water Flow Hall Sensor Switch Flow Meter Flowmeter Counter 1-60L/min</td>
