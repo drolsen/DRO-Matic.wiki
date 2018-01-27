@@ -312,8 +312,8 @@ alt="Automatic Nutrient Doser" width="700" height="480" border="10" /></a>
 <tr>
 
 <tr>
-<td>HSH-Flo Electrical Solenoid Valve 1" DC12V V NPT Brass Electric valve (1'' DC12V Brass)</td>
-<td><a href="https://www.amazon.com/dp/B014GN1GHM/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=31Z2609MUG0IV&coliid=I27LB2TRF66R3U&psc=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41r3hdxhjML._SL500_SL135_.jpg" width="128"></a></td>
+<td>uxcell DC 12V Brass Electric Solenoid Valve NPT 1" Pipeline Female Thread NC Direct Action</td>
+<td><a href="https://www.amazon.com/uxcell-Electric-Solenoid-Pipeline-Female/dp/B01M7PFE6P/ref=sr_1_sc_1?ie=UTF8&qid=1517043540&sr=8-1-spell&keywords=1%2Bin%2Bsolinoid%2Bvalve&th=1"><img src="https://images-na.ssl-images-amazon.com/images/I/41r3hdxhjML._SL500_SL135_.jpg" width="128"></a></td>
 <td>2</td>
 <td>$67.98</td>
 </tr>
